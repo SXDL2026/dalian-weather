@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="24" fill="#4a6fa5"/>
+  <polyline points="20,150 50,80 80,110 110,50 140,90 170,30" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="178" text-anchor="middle" font-size="22" fill="white" font-family="sans-serif">大连气温</text>
+</svg>
